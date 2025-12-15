@@ -3,7 +3,7 @@
 import { test, expect } from '@playwright/test';
 
 test('Simple Form Demo test', async ({ page }) => {
-  // 1. Open Lambda Test's Selenium Playground
+  // 1. Open Lambda Test's 
   await page.goto('https://www.lambdatest.com/selenium-playground');
 
   // 2. Click "Simple Form Demo"
